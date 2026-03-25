@@ -1,0 +1,80 @@
+{
+  "selfMode": false,
+  "ownerNumbers": [
+    "6281234567890",
+    "6281234567890"
+  ],
+  "ownerType": 3,
+  "welcomeType": 5,
+  "replyVariant": 8,
+  "menuVariant": 12,
+  "botAfk": {
+    "active": false
+  },
+  "cmdVn": false,
+  "autoSholatKota": {
+    "id": "2622",
+    "nama": "KOTA MAKASSAR"
+  },
+  "onlyGc": false,
+  "onlyPc": false,
+  "giveaways": {
+    "GA-MGKQB4": {
+      "giveawayId": "GA-MGKQB4",
+      "chatId": "120363423808062915@g.us",
+      "title": "start Ini Contoh",
+      "prizeName": "Test Test",
+      "prizeDetails": "Akun Free Fire: Ppppp",
+      "description": "Ini Deskripsi",
+      "winners": 2,
+      "endTime": 1770775036179,
+      "creatorId": "6283106414327@s.whatsapp.net",
+      "adminJid": "6283106414327@s.whatsapp.net",
+      "participants": [
+        "6283106414327@s.whatsapp.net",
+        "628979985621@s.whatsapp.net"
+      ],
+      "ended": true,
+      "createdAt": 1770771436179,
+      "endedAt": 1770771592193,
+      "winnerList": [
+        "628979985621@s.whatsapp.net",
+        "6283106414327@s.whatsapp.net"
+      ]
+    }
+  },
+  "botMode": "self",
+  "audioMenu": true,
+  "transactionSessions": {},
+  "premiumUsers": [
+    "155753415500028",
+    "281157149155422"
+  ],
+  "similarity": false,
+  "botRules": null,
+  "goodbyeType": 5,
+  "onlyAdmin": false,
+  "selfAdmin": false,
+  "publicAdmin": false,
+  "_lastEnergiDefault": 99999,
+  "_lastEnergiPremium": 99999999,
+  "lastLimitReset": "2026-03-19T17:00:00.042Z",
+  "onlyThisGroup": null,
+  "autoJpm": {
+    "enabled": false,
+    "intervalMs": 900000,
+    "message": {
+      "text": "Autojpm on 1m",
+      "media": {
+        "type": "video",
+        "path": "C:\\Users\\FauzanAPP\\Downloads\\REVIEWBOT\\storage\\autojpm\\autojpm_1774156973648.mp4",
+        "mimetype": "video/mp4",
+        "fileName": "autojpm_1774156973648.mp4"
+      }
+    },
+    "lastRun": 1774157878673,
+    "nextRun": 1774158778673
+  },
+  "jedaJpm": 10000,
+  "globalCustomReplies": []
+}
